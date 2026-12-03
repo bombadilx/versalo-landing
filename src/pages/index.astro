@@ -1,6 +1,9 @@
 ---
 const title = 'Versalo — Sell in 30 languages by Friday';
 const description = 'Translate your Shopify store into 30 languages in one click. Help shoppers feel at home wherever they find your products.';
+const siteUrl = 'https://bombadilx.github.io/versalo-landing/';
+const baseUrl = import.meta.env.BASE_URL.endsWith('/') ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const faviconUrl = `${baseUrl}favicon.svg`;
 ---
 
 <!doctype html>
@@ -14,9 +17,9 @@ const description = 'Translate your Shopify store into 30 languages in one click
 		<meta property="og:type" content="website" />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
-		<meta property="og:image" content="https://versalo.netlify.app/og-image.svg" />
-		<link rel="canonical" href="https://versalo.netlify.app/" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta property="og:image" content={`${siteUrl}og-image.svg`} />
+		<link rel="canonical" href={siteUrl} />
+		<link rel="icon" type="image/svg+xml" href={faviconUrl} />
 	</head>
 	<body>
 		<header class="topbar wrap">

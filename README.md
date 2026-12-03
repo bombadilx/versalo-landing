@@ -1,6 +1,10 @@
 # Versalo landing page
 
-One page for the fictional Versalo Shopify translation product. Built with Astro as a static site.
+One page for the fictional Versalo Shopify translation product. Built with Astro as a static site and deployed to GitHub Pages.
+
+## Live site
+
+https://bombadilx.github.io/versalo-landing/
 
 ## Run locally
 
@@ -18,7 +22,7 @@ npm run build
 npm run preview
 ```
 
-The production files are generated in `dist/`. The planned host is Netlify. Update the canonical URL and Open Graph image URL in `src/pages/index.astro` if the final Netlify site name differs from `versalo.netlify.app`.
+The production files are generated in `dist/`. Pushing to `main` runs the GitHub Actions workflow in `.github/workflows/deploy.yml` and deploys the static build.
 
 ## Included
 
